@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'">
+    <title>WordApp</title>
+    <link rel="icon" href="../assets/icon.ico">
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./study.css">
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <div class="workspace">
+      <aside class="sidebar">
+        <a class="brand" href="#home" data-page="home">
+          <img class="brand-image" src="../assets/icon.png" alt="" width="38" height="38">
+          <span><strong>WordApp</strong><small>英语单词本</small></span>
+        </a>
+        <nav id="main-nav" class="nav" aria-label="主导航"></nav>
+        <div class="sidebar-bottom">
+          <button class="nav-button" type="button" data-page="settings" id="settings-nav"></button>
+          <div class="local-status"><span class="status-dot"></span>数据保存在本机</div>
+        </div>
+      </aside>
+
+      <div class="workspace-main">
+        <header class="topbar">
+          <div id="breadcrumb" class="breadcrumb"></div>
+          <div class="topbar-actions" id="topbar-actions"></div>
+        </header>
+        <main id="view" class="view" aria-busy="true">
+          <p class="loading">正在读取本地单词本…</p>
+        </main>
+      </div>
+    </div>
+
+    <dialog id="modal" aria-labelledby="modal-title"></dialog>
+    <div id="toasts" class="toast-stack" aria-live="polite"></div>
+    <div id="drop-overlay" class="drop-overlay" aria-hidden="true" hidden>
+      <div><strong>松开以导入词库</strong><span>支持 .txt、.tsv 和 .json</span></div>
+    </div>
+  </body>
+</html>

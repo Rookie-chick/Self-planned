@@ -1,0 +1,15 @@
+{
+  "name": "wordapp",
+  "productName": "WordApp",
+  "version": "1.0.1",
+  "private": true,
+  "description": "本地英语单词本",
+  "main": "src/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/*.test.cjs"
+  },
+  "devDependencies": {
+    "electron": "45.6.1"
+  }
+}
